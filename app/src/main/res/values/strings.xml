@@ -35,7 +35,7 @@
     <string name="ope_galones">Galones</string>
     <string name="ope_boleta">BOLETA</string>
     <string name="ope_factura">FACTURA</string>
-    <string name="ope_NDespacho">N/DPCHO.</string>
+    <string name="ope_NDespacho">NOTA DE DESPACHO</string>
     <string name="ope_NDespachoLargo">NOTA DE DESPACHO</string>
     <string name="ope_serafin">SERAFÍN</string>
     <string name="ope_puntos">PUNTOS</string>
@@ -64,7 +64,7 @@
     <string name="ope_cara">LADOS</string>
     <string name="op_manguera">MANGUERAS</string>
     <string name="op_modalida">MODALIDAD</string>
-    <string name="op_operacion">OPERACIÓN</string>
+    <string name="op_operacion">COMPROBANTE</string>
     <string name="op_transacciones">TRANSACCIONES</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>

@@ -33,24 +33,6 @@
         android:theme="@style/AppTheme"
         android:usesCleartextTraffic="true">
         <activity
-            android:name=".ConfigurarLados"
-            android:exported="false"
-            android:label="@string/title_activity_configurar_lados"
-            android:theme="@style/AppTheme.NoActionBar">
-            <meta-data
-                android:name="android.app.lib_name"
-                android:value="" />
-        </activity>
-        <activity
-            android:name=".ConfigurarPrecios"
-            android:exported="false"
-            android:label="Configuración Precios"
-            android:theme="@style/AppTheme.NoActionBar">
-            <meta-data
-                android:name="android.app.lib_name"
-                android:value="" />
-        </activity>
-        <activity
             android:name=".Bienvenida"
             android:exported="true"
             android:launchMode="singleInstance">
